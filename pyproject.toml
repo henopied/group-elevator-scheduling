@@ -1,0 +1,18 @@
+[project]
+name = "elevator-sim"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "Heno Pied", email = "13500516+henopied@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "tabulate>=0.10.0",
+]
+
+[project.scripts]
+elevator-sim = "elevator_sim:main"
+
+[build-system]
+requires = ["uv_build>=0.9.30,<0.10.0"]
+build-backend = "uv_build"
